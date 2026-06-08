@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Brittany Ochoa-Nordstrum: Portfolio Design System: Typography</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Custom styles for this template -->
+  <link href="../css/sidebars.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <nav class="navbar navbar-light bg-success border-bottom-0 sticky-top">
+    <button class="navbar-toggler d-block d-md-none navbar-hieght" type="button" data-bs-toggle="offcanvas"
+      data-bs-target="#sidebar" aria-controls="sidebar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+  </nav>
+
+  <!-- Mobile/offcanvas sidebar -->
+  <div class="offcanvas offcanvas-start bg-success d-md-block" tabindex="-1" id="sidebar"
+    aria-labelledby="sidebarLabel">
+
+    <div class="offcanvas-header">
+      <h1 class="d-flex align-items-center text-center pb-3 link-dark text-decoration-none border-bottom">BON</h1>
+
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body">
+      <ul class="nav flex-column">
+        <ul class="list-unstyled ps-0">
+
+          <li class="mb-1">
+            <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+              <li>
+                <a href="../index.html" class="link-dark d-inline-flex text-decoration-none rounded">
+                  <div class="offCanvas-home">
+                    Home
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="mb-1">
+            <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse" data-bs-target="#mobile-foundations-collapse" aria-expanded="true">
+              Foundations
+            </button>
+
+            <div class="collapse show" id="mobile-foundations-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li>
+                  <a href="#" class="link-dark d-inline-flex text-decoration-none rounded">
+                    <span class="activeLink rounded">Typography</span>
+                  </a>
+                </li>
+                <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="mb-1">
+            <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse" data-bs-target="#mobile-components-collapse" aria-expanded="false">
+              Components
+            </button>
+
+            <div class="collapse" id="mobile-components-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Primary Button</a></li>
+                <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Research Insight Card</a></li>
+                <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study Hero</a></li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="mb-1">
+            <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+              data-bs-toggle="collapse" data-bs-target="#mobile-patterns-collapse" aria-expanded="false">
+              Page Patterns
+            </button>
+
+            <div class="collapse" id="mobile-patterns-collapse">
+              <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                <li><a href="../patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                <li><a href="../patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+              </ul>
+            </div>
+          </li>
+
+        </ul>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Desktop sidebar -->
+  <div class="container-fluid">
+    <div class="row">
+
+      <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar shadow">
+        <div class="position-sticky bg-success vh-100">
+          <div class="pt-3">
+
+            <a href="../index.html"
+              class="d-flex align-items-center text-center pb-3 mb-3 link-dark text-decoration-none border-bottom">
+              <h1>BON</h1>
+            </a>
+
+            <ul class="nav flex-column">
+              <ul class="list-unstyled ps-0">
+
+                <li class="mb-1">
+                  <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#desktop-foundations-collapse" aria-expanded="true">
+                    Foundations
+                  </button>
+
+                  <div class="collapse show" id="desktop-foundations-collapse">
+                    <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                      <li>
+                        <a href="#" class="link-dark d-inline-flex text-decoration-none rounded">
+                          <span class="activeLink rounded">Typography</span>
+                        </a>
+                      </li>
+                      <li><a href="color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                      <li><a href="logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+                    </ul>
+                  </div>
+                </li>
+
+                <li class="mb-1">
+                  <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#desktop-components-collapse" aria-expanded="false">
+                    Components
+                  </button>
+
+                  <div class="collapse" id="desktop-components-collapse">
+                    <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                      <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Primary Button</a></li>
+                      <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Research Insight Card</a></li>
+                      <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study Hero</a></li>
+                    </ul>
+                  </div>
+                </li>
+
+                <li class="mb-1">
+                  <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed"
+                    data-bs-toggle="collapse" data-bs-target="#desktop-patterns-collapse" aria-expanded="false">
+                    Page Patterns
+                  </button>
+
+                  <div class="collapse" id="desktop-patterns-collapse">
+                    <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                      <li><a href="../patterns/page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                      <li><a href="../patterns/page2.html" class="link-dark d-inline-flex text-decoration-none rounded">Case Study</a></li>
+                    </ul>
+                  </div>
+                </li>
+
+              </ul>
+            </ul>
+
+          </div>
+        </div>
+      </nav>
+
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+        <div class="container-fluid overflow-auto">
+          <div class="row p-5">
+            <div id="content">
+
+              <h1>Typography</h1>
+
+              <p>
+                Typography in this system supports scannable research storytelling. Headings create structure, body text explains context, and smaller labels help organize methods, participant details, and research evidence.
+              </p>
+
+              <h2>Typographic Hierarchy</h2>
+
+              <p>
+                The hierarchy is designed to help portfolio visitors move from high-level project summaries into deeper research details without feeling overwhelmed.
+              </p>
+
+              <div class="pattern-section">
+                <p class="eyebrow">H1 / Page Title</p>
+                <h1>Inclusive UX Research Portfolio</h1>
+                <p>Used for major page titles such as portfolio home, case study pages, and foundation pages.</p>
+              </div>
+
+              <div class="pattern-section">
+                <p class="eyebrow">H2 / Section Header</p>
+                <h2>Research Goals</h2>
+                <p>Used for major sections such as goals, methods, findings, recommendations, and impact.</p>
+              </div>
+
+              <div class="pattern-section">
+                <p class="eyebrow">H3 / Subsection Header</p>
+                <h3>Finding 01: Navigation labels needed more clarity</h3>
+                <p>Used for smaller groupings within case studies, including findings, themes, and component titles.</p>
+              </div>
+
+              <div class="pattern-section">
+                <p class="eyebrow">Body Text</p>
+                <p>
+                  Body text is used for project descriptions, methodology, synthesis, insight explanations, and recommendations. It should be written in clear language and broken into readable paragraphs.
+                </p>
+              </div>
+
+              <div class="pattern-section">
+                <p class="eyebrow">Caption / Metadata</p>
+                <p class="small">
+                  Example: Mixed-methods study · Moderated usability testing · May 2026
+                </p>
+                <p>Captions are used for project details, image labels, dates, participant groups, and research methods.</p>
+              </div>
+
+              <h2>Accessibility Considerations</h2>
+
+              <p>
+                Heading levels should follow a logical order so screen reader users can understand the page structure.
+              </p>
+
+              <p>
+                Body text should remain large enough to read comfortably and should not be placed over busy backgrounds.
+              </p>
+
+              <p>
+                Line height, paragraph spacing, and contrast should support longer reading moments within case studies.
+              </p>
+
+            </div>
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

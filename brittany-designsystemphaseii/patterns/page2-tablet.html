@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>Your name should be here: Mini-Design System: Page Patterns</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <!-- Custom styles for this template -->
+    <link href="../css/sidebars.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-light bg-success border-bottom-0  sticky-top">
+        <!-- Navbar toggle button (hamburger icon) -->
+       
+            
+            <button class="navbar-toggler d-block d-md-none navbar-hieght"
+                type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#sidebar"
+                aria-controls="sidebar">
+                 <span class="navbar-toggler-icon"></span>
+            </button>
+        
+    </nav>
+
+    </nav>
+<!-- This topbar toggle to the off canvas -->
+    <div class="offcanvas offcanvas-start bg-success d-md-block" 
+        tabindex="-1" id="sidebar"
+        aria-labelledby="sidebarLabel">
+        <div class="offcanvas-header">
+        
+         <h1 class = "d-flex align-items-center text-center pb-3 link-dark text-decoration-none border-bottom" >Your large logo</h1>
+            <button type="button"
+                    class="btn-close text-reset"
+                    data-bs-dismiss="offcanvas"
+                    aria-label="Close">
+            </button>
+        </div>
+        <div class="offcanvas-body ">
+            <ul class="nav flex-column">
+                <ul class="list-unstyled ps-0">
+                  <li class="mb-1">
+                    <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                      <li><a href="../index.html" class="link-dark d-inline-flex text-decoration-none rounded">
+                        <div class = "offCanvas-home"> 
+                          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-left" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M15 8a.5.5 0 0 0-.5-.5H2.707l3.147-3.146a.5.5 0 1 0-.708-.708l-4 4a.5.5 0 0 0 0 .708l4 4a.5.5 0 0 0 .708-.708L2.707 8.5H14.5A.5.5 0 0 0 15 8"/>
+                          </svg>
+                          Home</div>
+
+                      </a></li>
+                      </ul>
+                  </li>
+                    <li class="mb-1">
+                      <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                      data-bs-toggle="collapse" data-bs-target="#foundations-collapse" aria-expanded="false">
+                      Foundations
+                      </button>
+                      <div class="collapse" id="foundations-collapse">
+                        <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                          <li><a href="../foundation/type.html" class="link-dark d-inline-flex text-decoration-none rounded ">Typography</a></li>
+                          <li><a href="../foundation/color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                          <li><a href="../foundation/logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+                        </ul>
+                      </div>
+                    </li>
+                    <li class="mb-1">
+                        <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                        data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
+                         Components
+                        </button>
+                        <div class="collapse" id="components-collapse">
+                          <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                            <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                            <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                            <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                     
+                          </ul>
+                        </div>
+                      </li>
+                      <li class="mb-1">
+                        <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                        data-bs-toggle="collapse" data-bs-target="#patterns-collapse" aria-expanded="false">
+                          Page Patterns
+                        </button>
+                        <div class="collapse  show" id="patterns-collapse">
+                          <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                            <li><a href="page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                            <li><a href="#" class="link-dark d-inline-flex text-decoration-none rounded"><span class = "activeLink rounded">Case Study</span></a></li>
+                    </ul>
+            </ul>
+        </div>
+    </div>
+<!-- This is the sidebar menu -->
+    <div class="container-fluid ">
+        <div class="row">
+            <nav id="sidebarMenu"
+                class="col-md-3 col-lg-2 d-none d-md-block bg-light sidebar shadow">
+                <div class="position-sticky bg-success vh-100">
+                    <div class="pt-3">
+                    
+                      <a href="../index.html" class="d-flex align-items-center text-center pb-3 mb-3 link-dark text-decoration-none border-bottom">
+    
+                        <h1>Your Logo here</h1>
+                      </a>
+                        <ul class="nav flex-column">
+                            <ul class="list-unstyled ps-0">
+                              
+                                <li class="mb-1">
+                                  <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                                  data-bs-toggle="collapse" data-bs-target="#foundations-collapse" aria-expanded="false">
+                                  Foundations
+                                  </button>
+                                  <div class="collapse" id="foundations-collapse">
+                                    <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                                      <li><a href="../foundation/type.html" class="link-dark d-inline-flex text-decoration-none rounded">Typography</a></li>
+                                      <li><a href="../foundation/color.html" class="link-dark d-inline-flex text-decoration-none rounded">Color</a></li>
+                                      <li><a href="../foundation/logo.html" class="link-dark d-inline-flex text-decoration-none rounded">Logo</a></li>
+                                    </ul>
+                                  </div>
+                                </li>
+                                <li class="mb-1">
+                                    <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                                    data-bs-toggle="collapse" data-bs-target="#components-collapse" aria-expanded="false">
+                                     Components
+                                    </button>
+                                    <div class="collapse " id="components-collapse">
+                                      <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                                        <li><a href="../components/component1.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                                        <li><a href="../components/component2.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                                        <li><a href="../components/component3.html" class="link-dark d-inline-flex text-decoration-none rounded">Component Name</a></li>
+                                 
+                                      </ul>
+                                    </div>
+                                  </li>
+                                  <li class="mb-1">
+                                    <button class="btn btn-toggle d-inline-flex align-items-center rounded border-0 collapsed" 
+                                    data-bs-toggle="collapse " data-bs-target="#patterns-collapse" aria-expanded="false">
+                                      Page Patterns
+                                    </button>
+                                    <div class="collapse  show" id="patterns-collapse">
+                                      <ul class="btn-toggle-nav list-unstyled fw-normal pb-1 small">
+                                        <li><a href="page1.html" class="link-dark d-inline-flex text-decoration-none rounded">Homepage</a></li>
+                                        <li><a href="#" class="link-dark d-inline-flex text-decoration-none rounded"><span class = "activeLink rounded">Case Study</span></a></li>
+                                </ul>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+
+
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 ">
+  <!-- Page Content -->
+  <div class="container-fluid overflow-auto">
+    <div class="row p-5">
+      <div id="content">
+
+        <p class="eyebrow">Tablet Pattern · 768px wide</p>
+        <h1>Page Pattern 2: Case Study Detail Page</h1>
+
+        <p>
+          This tablet version shows how a portfolio case study can organize research context, methods, findings, recommendations, and impact on a medium-width screen.
+        </p>
+
+        <section class="case-hero mb-4">
+          <p class="eyebrow">UX Research Case Study</p>
+          <h1>Women’s Plus & Men’s Big & Tall Navigation Redesign</h1>
+          <p>
+            A mixed-methods research study focused on improving findability, category clarity, and inclusive shopping experiences for extended sizing customers.
+          </p>
+          <a href="#" class="btn btn-primary">Back to Portfolio</a>
+        </section>
+
+        <div class="pattern-section">
+          <h2>Research Goal</h2>
+          <p>
+            The goal of this study was to understand how shoppers found extended sizing categories and where navigation labels or page structures created confusion.
+          </p>
+        </div>
+
+        <div class="pattern-section">
+          <h2>Methods</h2>
+          <p>
+            The study used moderated usability testing, navigation evaluation, and behavioral observation to identify points of friction in the shopping journey.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12">
+            <div class="card insight-card h-100">
+              <div class="card-body">
+                <span class="badge text-bg-light">Finding</span>
+                <h3 class="h5 mt-3">Category labels needed more clarity.</h3>
+                <p>
+                  Participants had trouble knowing where extended sizing lived when labels were hidden too deep in the navigation.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card insight-card h-100">
+              <div class="card-body">
+                <span class="badge text-bg-light">Recommendation</span>
+                <h3 class="h5 mt-3">Make inclusive paths visible earlier.</h3>
+                <p>
+                  The navigation should surface extended sizing categories earlier and use clearer language to reduce trial-and-error behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pattern-section mt-4">
+          <h2>Impact</h2>
+          <p>
+            The research gave product and design teams clearer direction for organizing category paths and supporting a more inclusive shopping experience.
+          </p>
+        </div>
+
+        <div class="pattern-section">
+          <h2>Dimensions</h2>
+          <p>
+            Tablet artboard: 768px wide by 1024px high. This version stacks findings and recommendations vertically to support readability on medium screens.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</main>
+         
+    
+
+               
+            </main>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle with Popper -->
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    </script>
+</body>
+
+</html>
